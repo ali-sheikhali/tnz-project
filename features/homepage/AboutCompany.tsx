@@ -1,11 +1,39 @@
+"use client";
+
 import Image from "next/image";
 import Link from "next/link";
+import { useEffect, useRef, useState } from "react";
 import companyImage from "../../public/image/company-pic.jpg";
 
 export default function AboutCompany() {
+  const sectionRef = useRef<HTMLElement>(null);
+  const [isVisible, setIsVisible] = useState(false);
+
+  useEffect(() => {
+    const node = sectionRef.current;
+    if (!node) return;
+
+    const observer = new IntersectionObserver(
+      ([entry]) => {
+        if (entry.isIntersecting) {
+          setIsVisible(true);
+          observer.disconnect();
+        }
+      },
+      { threshold: 0.3 }
+    );
+
+    observer.observe(node);
+    return () => observer.disconnect();
+  }, []);
+
   return (
-    <section className="bg-gray-50 py-16 md:py-24">
-      <div className="mx-auto flex w-11/12 flex-col items-center gap-10 lg:flex-row lg:gap-16">
+    <section ref={sectionRef} className="bg-gray-50 py-16 md:py-24">
+      <div
+        className={`mx-auto flex w-11/12 flex-col items-center gap-10 transition-all duration-700 ease-out motion-reduce:transform-none motion-reduce:transition-none lg:flex-row lg:gap-16 ${
+          isVisible ? "translate-y-0 opacity-100" : "translate-y-12 opacity-0"
+        }`}
+      >
         <div className="w-full lg:w-1/2">
           <p className="text-sm font-semibold text-red-600">درباره شرکت</p>
           <h2 className="mt-3 text-2xl font-bold leading-relaxed text-gray-900 md:text-4xl">
