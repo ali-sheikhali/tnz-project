@@ -1,4 +1,9 @@
+import HeroHeader from "@/features/heroHeader/HeroHeader";
 
 export default function Home() {
-    return "hello world"
+    return (
+        <main>
+            <HeroHeader />
+        </main>
+    )
 }
