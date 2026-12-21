@@ -1,4 +1,4 @@
-import HeroHeader from "@/features/heroHeader/HeroHeader";
+import HeroHeader from "@/features/homepage/HeroHeader";
 
 export default function Home() {
     return (
