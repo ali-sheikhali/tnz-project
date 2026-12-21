@@ -33,7 +33,7 @@ const products = [
 
 export default function RecommendedProduct() {
   return (
-    <section className="bg-white py-5 border border-gray-400 w-11/12 mx-auto -mt-10 z-10 relative rounded-md">
+    <section className="bg-white py-5 md:py-10 border border-gray-400 w-11/12 mx-auto -mt-10 z-10 relative rounded-md">
       <div className="mx-auto w-11/12">
         <div className="mb-10 flex flex-col gap-4 sm:flex-row sm:items-center sm:justify-between">
           <div className="w-5/12">
@@ -44,7 +44,7 @@ export default function RecommendedProduct() {
                  روغنی سفارشی 
             </h2>
           </div>
-          <p className="w-7/12 text-[12px] font-semibold transition-colors">
+          <p className="w-7/12 text-[12px] md:text-md xl:text-xl transition-colors">
             ایدمیتسو IFG که توسط علاقه‌مندان سخت‌گیر به ویژه در مورد روغن موتور
             طراحی شده است، به لطف فناوری دقیق و سفارشی‌سازی‌شده، به شما امکان
             می‌دهد از حداکثر عملکرد موتور و لذت رانندگی فراتر از انتظار لذت
