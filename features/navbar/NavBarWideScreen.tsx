@@ -5,7 +5,7 @@ export default function NavBarWideScreen() {
     <div className="flex gap-2">
       <Link href="/">صفحه اصلی</Link>
       <Link href="/">محصولات</Link>
-      <Link href="/">درباره ما</Link>
+      <Link href="/about">درباره ما</Link>
     </div>
   );
 }
