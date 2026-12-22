@@ -84,7 +84,7 @@ export default function Footer() {
 
       <div className="border-t border-gold py-4">
         <p className="mx-auto w-11/12 text-center text-xs text-gray-500">
-          © {new Date().getFullYear()} تمامی حقوق محفوظ است.
+          © 2027 تمامی حقوق محفوظ است.
         </p>
       </div>
     </footer>
