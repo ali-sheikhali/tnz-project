@@ -47,6 +47,10 @@ export default function MobileMenu() {
           <Link href="/about" onClick={() => setOpen(false)}>
             درباره ما
           </Link>
+
+          <Link href="/contact" onClick={() => setOpen(false)}>
+            تماس با ما
+          </Link>
         </nav>
       </div>
     </>

@@ -6,6 +6,7 @@ export default function NavBarWideScreen() {
       <Link href="/">صفحه اصلی</Link>
       <Link href="/">محصولات</Link>
       <Link href="/about">درباره ما</Link>
+      <Link href="/contact">تماس با ما</Link>
     </div>
   );
 }
