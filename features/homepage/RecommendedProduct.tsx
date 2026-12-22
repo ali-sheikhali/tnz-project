@@ -33,18 +33,21 @@ const products = [
 
 export default function RecommendedProduct() {
   return (
-    <section className="bg-white py-5 md:py-10 border border-gray-400 w-11/12 mx-auto -mt-10 z-10 relative rounded-md">
+    <section className="relative z-10 mx-auto -mt-10 w-11/12 rounded-md border border-gold/50 bg-[#171717] py-6 md:py-10">
       <div className="mx-auto w-11/12">
-        <div className="mb-10 flex flex-col gap-4 sm:flex-row sm:items-center sm:justify-between">
-          <div className="w-5/12">
-            <p className="text-sm font-semibold text-red-600 w-full">
+        {/* Section Header */}
+        <div className="mb-10 flex flex-col gap-5 sm:flex-row sm:items-center sm:justify-between">
+          <div className="w-full sm:w-5/12">
+            <p className="w-full text-sm font-semibold text-red-500">
               انتخاب کارشناسان
             </p>
-            <h2 className="mt-2 text-sm font-bold text-gray-900 md:text-4xl">
-                 روغنی سفارشی 
+
+            <h2 className="mt-2 text-2xl font-bold text-white md:text-4xl">
+              روغن سفارشی
             </h2>
           </div>
-          <p className="w-7/12 text-[12px] md:text-md xl:text-xl transition-colors">
+
+          <p className="w-full text-xs leading-7 text-gray-300 md:w-7/12 md:text-sm xl:text-base">
             ایدمیتسو IFG که توسط علاقه‌مندان سخت‌گیر به ویژه در مورد روغن موتور
             طراحی شده است، به لطف فناوری دقیق و سفارشی‌سازی‌شده، به شما امکان
             می‌دهد از حداکثر عملکرد موتور و لذت رانندگی فراتر از انتظار لذت
@@ -52,33 +55,42 @@ export default function RecommendedProduct() {
           </p>
         </div>
 
+        {/* Products Grid */}
         <div className="grid gap-6 sm:grid-cols-2 lg:grid-cols-4">
           {products.map((product) => (
             <article
               key={product.id}
-              className="group flex h-full flex-col overflow-hidden rounded-sm border border-gray-200 bg-gray-100 shadow-sm transition-shadow hover:shadow-md"
+              className="group flex h-full flex-col overflow-hidden rounded-md border border-gold/40 bg-[#252525] shadow-sm transition-all duration-300 hover:-translate-y-1 hover:border-gold hover:shadow-lg"
             >
-              <div className="relative aspect-[4/3] w-full bg-gray-100">
+              {/* Product Image */}
+              <div className="relative aspect-[4/3] w-full overflow-hidden bg-[#202020]">
                 <Image
                   src={product.image}
                   alt={product.name}
                   fill
-                  className="object-cover transition-transform duration-300 group-hover:scale-105"
+                  sizes="(max-width: 640px) 100vw, (max-width: 1024px) 50vw, 25vw"
+                  className="object-cover transition-transform duration-500 group-hover:scale-105"
                 />
               </div>
 
-              <div className="flex flex-1 flex-col p-5">
-                <h3 className="text-lg font-bold text-gray-900">
+              {/* Product Information */}
+              <div className="flex flex-1 flex-col p-4 md:p-5">
+                <h3 className="text-base font-bold text-white md:text-lg">
                   {product.name}
                 </h3>
-                <p className="mt-2 text-sm leading-7 text-gray-600">
+
+                <p className="mt-2 flex-1 text-sm leading-7 text-gray-400">
                   {product.description}
                 </p>
+
                 <Link
                   href="/"
-                  className="mt-5 inline-flex items-center text-sm font-semibold text-red-600 transition-colors hover:text-red-700"
+                  className="mt-5 inline-flex w-fit items-center text-sm font-semibold text-gold transition-colors duration-300 hover:text-yellow-300"
                 >
                   مشاهده محصول
+                  <span className="mr-2 transition-transform duration-300 group-hover:-translate-x-1">
+                    ←
+                  </span>
                 </Link>
               </div>
             </article>
