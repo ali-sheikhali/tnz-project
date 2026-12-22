@@ -2,34 +2,16 @@
 
 import Image from "next/image";
 import Link from "next/link";
-import { useEffect, useRef, useState } from "react";
 import companyImage from "../../public/image/company-pic.jpg";
+import useRevealOnScroll from "@/hooks/useRevealOnScroll";
 
 export default function AboutCompany() {
-  const sectionRef = useRef<HTMLElement>(null);
-  const [isVisible, setIsVisible] = useState(false);
-
-  useEffect(() => {
-    const node = sectionRef.current;
-    if (!node) return;
-
-    const observer = new IntersectionObserver(
-      ([entry]) => {
-        if (entry.isIntersecting) {
-          setIsVisible(true);
-          observer.disconnect();
-        }
-      },
-      { threshold: 0.3 }
-    );
-
-    observer.observe(node);
-    return () => observer.disconnect();
-  }, []);
+  const { ref, isVisible } = useRevealOnScroll<HTMLDivElement>();
 
   return (
-    <section ref={sectionRef} className="bg-gray-50 py-16 md:py-24">
+    <section className="bg-gray-50 py-16 md:py-24">
       <div
+        ref={ref}
         className={`mx-auto flex w-11/12 flex-col items-center gap-10 transition-all duration-700 ease-out motion-reduce:transform-none motion-reduce:transition-none lg:flex-row lg:gap-16 ${
           isVisible ? "translate-y-0 opacity-100" : "translate-y-12 opacity-0"
         }`}
