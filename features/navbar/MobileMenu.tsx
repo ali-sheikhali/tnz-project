@@ -1,9 +1,14 @@
 ﻿"use client";
 
-import Image from "next/image";
 import Link from "next/link";
-import hamburgerIcon from "../../public/image/hamburger-svgrepo-com.png";
 import { useState } from "react";
+
+const navItems = [
+  { href: "/", label: "صفحه اصلی" },
+  { href: "/category", label: "محصولات" },
+  { href: "/about", label: "درباره ما" },
+  { href: "/contact", label: "تماس با ما" },
+];
 
 export default function MobileMenu() {
   const [open, setOpen] = useState(false);
@@ -40,21 +45,16 @@ export default function MobileMenu() {
         </div>
 
         <nav className="flex flex-col items-center text-white gap-6 p-5">
-          <Link href="/" onClick={() => setOpen(false)}>
-            صفحه اصلی
-          </Link>
-
-          <Link href="/category" onClick={() => setOpen(false)}>
-            محصولات
-          </Link>
-
-          <Link href="/about" onClick={() => setOpen(false)}>
-            درباره ما
-          </Link>
-
-          <Link href="/contact" onClick={() => setOpen(false)}>
-            تماس با ما
-          </Link>
+          {navItems.map((item) => (
+            <Link
+              key={item.href}
+              href={item.href}
+              onClick={() => setOpen(false)}
+              className="relative pb-1 after:absolute after:bottom-0 after:right-0 after:w-0 after:border-b-2 after:border-gold after:transition-all after:duration-300 hover:after:w-full"
+            >
+              {item.label}
+            </Link>
+          ))}
         </nav>
       </div>
     </>
