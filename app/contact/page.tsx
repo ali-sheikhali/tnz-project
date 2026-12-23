@@ -34,7 +34,7 @@ export default function ContactPage() {
           {contactInfo.map((item) => (
             <div
               key={item.label}
-              className="rounded-sm border border-gray-800 bg-neutral-950 p-6"
+              className="rounded-sm border border-gold bg-neutral-950 p-6"
             >
               <p className="text-sm font-semibold text-red-600">{item.label}</p>
               {item.href ? (
@@ -72,7 +72,7 @@ export default function ContactPage() {
           </a>
         </div>
 
-        <div className="mt-10 rounded-sm border border-gray-800 bg-neutral-950 p-6 md:p-8">
+        <div className="mt-10 rounded-sm border border-gold bg-neutral-950 p-6 md:p-8">
           <h2 className="text-xl font-bold text-white md:text-2xl">
             ما را در شبکه‌های اجتماعی دنبال کنید
           </h2>
