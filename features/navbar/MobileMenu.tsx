@@ -1,5 +1,8 @@
-"use client";
+﻿"use client";
+
+import Image from "next/image";
 import Link from "next/link";
+import hamburgerIcon from "../../public/image/hamburger-svgrepo-com.png";
 import { useState } from "react";
 
 export default function MobileMenu() {
@@ -40,9 +43,11 @@ export default function MobileMenu() {
           <Link href="/" onClick={() => setOpen(false)}>
             صفحه اصلی
           </Link>
-          <Link href="category" onClick={() => setOpen(false)}>
-            دسته بندی محصولات
+
+          <Link href="/category" onClick={() => setOpen(false)}>
+            محصولات
           </Link>
+
           <Link href="/about" onClick={() => setOpen(false)}>
             درباره ما
           </Link>

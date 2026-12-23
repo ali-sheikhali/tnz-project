@@ -4,8 +4,9 @@ import SocialLinks from "./SocialLinks";
 
 const navLinks = [
   { href: "/", label: "صفحه اصلی" },
-  { href: "/", label: "محصولات" },
+  { href: "/category", label: "محصولات" },
   { href: "/about", label: "درباره ما" },
+  { href: "/contact", label: "تماس با ما" },
 ];
 
 
