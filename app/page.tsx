@@ -2,12 +2,14 @@ import HeroHeader from "@/features/homepage/HeroHeader";
 import RecommendedProduct from "@/features/homepage/RecommendedProduct";
 import AboutCompany from "@/features/homepage/AboutCompany";
 import SuggestCategory from "@/features/homepage/SuggestCategory";
+import ScrollToTopButton from "@/components/ui/ScrollToTopButton";
 
 export default function Home() {
   return (
     <main>
       <HeroHeader />
       <RecommendedProduct />
+      <ScrollToTopButton />
       <AboutCompany />
       <SuggestCategory
         title="روغن دریایی"
