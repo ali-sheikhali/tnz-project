@@ -1,4 +1,4 @@
-﻿"use client";
+"use client";
 
 import Image from "next/image";
 import { useState } from "react";
@@ -52,6 +52,7 @@ export default function HeroHeader() {
       ))}
 
       <div className="absolute inset-0 bg-black/70" />
+      <div className="pointer-events-none absolute inset-x-0 bottom-0 h-32 bg-gradient-to-b from-transparent to-[#141414]" />
 
       <div className="pointer-events-none absolute inset-0 z-10 -mr-36 flex items-center sm:-mr-60 md:-mr-[450px] xl:-mr-[650px] 2xl:-mr-[750px] 3xl:-mr-[1150px]">
         <div
@@ -66,7 +67,7 @@ export default function HeroHeader() {
             سازنده برای پر کردن اولیه سیستم‌های میلیون‌ها خودروی ژاپنی هستند که
             در سراسر جهان تولید می‌شوند.
           </p>
-          <button className="h-16 w-40 rounded-sm bg-red-600 font-bold text-white hover:bg-red-700">
+          <button className="h-16 w-40 rounded-sm bg-gold font-bold text-black hover:bg-yellow-300">
             مشاهده محصولات
           </button>
         </div>
@@ -82,7 +83,7 @@ export default function HeroHeader() {
               goTo(index);
             }}
             className={`h-2.5 rounded-full transition-all ${
-              index === active ? "w-8 bg-red-600" : "w-2.5 bg-white/70 hover:bg-white"
+              index === active ? "w-8 bg-gold" : "w-2.5 bg-white/70 hover:bg-white"
             }`}
           />
         ))}
