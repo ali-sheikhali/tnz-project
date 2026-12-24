@@ -1,4 +1,4 @@
-﻿"use client";
+"use client";
 
 import Image, { type StaticImageData } from "next/image";
 import Link from "next/link";
@@ -36,7 +36,7 @@ export default function SuggestCategory({
         } ${isVisible ? "translate-y-0 opacity-100" : "translate-y-12 opacity-0"}`}
       >
         <div className="w-full lg:w-1/2">
-          <p className="text-sm font-semibold text-red-600">{label}</p>
+          <p className="text-sm font-semibold text-gold">{label}</p>
           <h2 className="mt-3 text-2xl font-bold leading-relaxed text-white md:text-4xl">
             {title}
           </h2>
@@ -46,7 +46,7 @@ export default function SuggestCategory({
 
           <Link
             href={href}
-            className="mt-8 inline-flex h-12 items-center justify-center rounded-sm bg-red-600 px-8 text-sm font-semibold text-white transition-colors hover:bg-red-700"
+            className="mt-8 inline-flex h-12 items-center justify-center rounded-sm bg-gold px-8 text-sm font-semibold text-black transition-colors hover:bg-yellow-300"
           >
             مشاهده دسته‌بندی
           </Link>

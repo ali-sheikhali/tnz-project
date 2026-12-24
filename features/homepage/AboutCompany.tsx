@@ -1,4 +1,4 @@
-﻿"use client";
+"use client";
 
 import Image from "next/image";
 import Link from "next/link";
@@ -17,7 +17,7 @@ export default function AboutCompany() {
         }`}
       >
         <div className="w-full lg:w-1/2">
-          <p className="text-sm font-semibold text-red-600">درباره شرکت</p>
+          <p className="text-sm font-semibold text-gold">درباره شرکت</p>
           <h2 className="mt-3 text-2xl font-bold leading-relaxed text-white md:text-4xl">
             پیشرو در تأمین روغن‌ها و روان‌کننده‌های صنعتی و خودرویی
           </h2>
@@ -29,11 +29,11 @@ export default function AboutCompany() {
           </p>
 
           <div className="mt-8 grid grid-cols-2 gap-6">
-            <div className="border-r-4 border-red-600 pr-4">
+            <div className="border-r-4 border-gold pr-4">
               <p className="text-2xl font-bold text-white md:text-3xl">+۶۵</p>
               <p className="mt-1 text-sm text-gray-300">سال تجربه و اعتماد</p>
             </div>
-            <div className="border-r-4 border-red-600 pr-4">
+            <div className="border-r-4 border-gold pr-4">
               <p className="text-2xl font-bold text-white md:text-3xl">+۱۰۰</p>
               <p className="mt-1 text-sm text-gray-300">محصول متنوع</p>
             </div>
@@ -41,7 +41,7 @@ export default function AboutCompany() {
 
           <Link
             href="/about"
-            className="mt-8 inline-flex h-12 items-center justify-center rounded-sm bg-red-600 px-8 text-sm font-semibold text-white transition-colors hover:bg-red-700"
+            className="mt-8 inline-flex h-12 items-center justify-center rounded-sm bg-gold px-8 text-sm font-semibold text-black transition-colors hover:bg-yellow-300"
           >
             بیشتر درباره ما
           </Link>

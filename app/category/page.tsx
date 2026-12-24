@@ -17,7 +17,7 @@ export default function CategoryPage() {
   return (
     <section className="bg-black py-16 md:py-24">
       <div className="mx-auto w-11/12">
-        <h1 className="mt-3 text-3xl font-bold text-white md:text-5xl">
+        <h1 className="mt-3 text-3xl font-bold text-gold md:text-5xl">
           دسته‌بندی محصولات
         </h1>
 

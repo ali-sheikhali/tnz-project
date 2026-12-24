@@ -21,7 +21,7 @@ export default function ContactPage() {
   return (
     <section className="bg-black py-16 md:py-24">
       <div className="mx-auto w-11/12">
-        <p className="text-sm font-semibold text-red-600">تماس با ما</p>
+        <p className="text-sm font-semibold text-gold">تماس با ما</p>
         <h1 className="mt-3 text-3xl font-bold text-white md:text-5xl">
           در ارتباط باشید
         </h1>
@@ -36,11 +36,11 @@ export default function ContactPage() {
               key={item.label}
               className="rounded-sm border border-gold bg-neutral-950 p-6"
             >
-              <p className="text-sm font-semibold text-red-600">{item.label}</p>
+              <p className="text-sm font-semibold text-gold">{item.label}</p>
               {item.href ? (
                 <a
                   href={item.href}
-                  className="mt-3 block text-sm text-white transition-colors hover:text-red-500"
+                  className="mt-3 block text-sm text-white transition-colors hover:text-yellow-300"
                 >
                   {item.value}
                 </a>
@@ -66,7 +66,7 @@ export default function ContactPage() {
             href={`https://www.openstreetmap.org/?mlat=${companyLocation.lat}&mlon=${companyLocation.lng}#map=15/${companyLocation.lat}/${companyLocation.lng}`}
             target="_blank"
             rel="noopener noreferrer"
-            className="mt-4 inline-block text-sm font-semibold text-red-600 transition-colors hover:text-red-500"
+            className="mt-4 inline-block text-sm font-semibold text-gold transition-colors hover:text-yellow-300"
           >
             مشاهده در نقشه
           </a>

@@ -32,7 +32,7 @@ const socialLinks = [
 
 export default function SocialLinks({
   className = "flex items-center gap-4",
-  itemClassName = "flex h-10 w-10 items-center justify-center rounded-full border border-gray-700 text-gray-300 transition-colors hover:border-red-600 hover:text-red-500",
+  itemClassName = "flex h-10 w-10 items-center justify-center rounded-full border border-gray-700 text-gray-300 transition-colors hover:border-gold hover:text-yellow-300",
 }: {
   className?: string;
   itemClassName?: string;

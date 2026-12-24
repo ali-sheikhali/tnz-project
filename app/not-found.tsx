@@ -4,7 +4,7 @@ export default function NotFound() {
   return (
     <section className="flex min-h-[70vh] items-center justify-center bg-black px-4 py-16">
       <div className="mx-auto flex w-11/12 max-w-lg flex-col items-center text-center">
-        <p className="text-7xl font-bold text-red-600 md:text-9xl">۴۰۴</p>
+        <p className="text-7xl font-bold text-gold md:text-9xl">۴۰۴</p>
         <h1 className="mt-4 text-2xl font-bold text-white md:text-4xl">
           این صفحه وجود ندارد
         </h1>
@@ -14,7 +14,7 @@ export default function NotFound() {
         </p>
         <Link
           href="/"
-          className="mt-8 inline-flex h-12 items-center justify-center rounded-sm bg-red-600 px-8 text-sm font-semibold text-white transition-colors hover:bg-red-700"
+          className="mt-8 inline-flex h-12 items-center justify-center rounded-sm bg-gold px-8 text-sm font-semibold text-black transition-colors hover:bg-yellow-300"
         >
           بازگشت به صفحه اصلی
         </Link>
