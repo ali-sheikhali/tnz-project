@@ -20,7 +20,7 @@ export default function CategoryPage() {
           {categories.map((category) => (
             <Link
               key={category.id}
-              href={`/products/${category.slug}`}
+              href={`/category/${category.slug}`}
               className="group relative block h-56 w-full overflow-hidden rounded-sm sm:h-72 md:h-80"
             >
               <Image
