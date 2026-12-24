@@ -33,7 +33,8 @@ const products = [
 
 export default function RecommendedProduct() {
   return (
-    <section className="relative z-10 mx-auto -mt-10 w-11/12 lg:w-8/12 rounded-md border border-black/50 shadow-xl bg-white py-6 md:py-10">
+    <section className="relative z-10 mx-auto -mt-10 w-11/12 lg:w-8/12 rounded-md
+      shadow-[0_4px_10px_rgba(0,0,0,0.8)] bg-[#d1d3d4] py-6 md:py-10">
       <div className="mx-auto w-11/12">
         {/* Section Header */}
         {/* <div className="mb-10 flex flex-col gap-5 sm:flex-row sm:items-center sm:justify-between">
@@ -60,7 +61,7 @@ export default function RecommendedProduct() {
           {products.map((product) => (
             <article
               key={product.id}
-              className="group flex h-full flex-col overflow-hidden rounded-md border border-black bg-white shadow-sm transition-all duration-300 hover:-translate-y-1 hover:border-black hover:shadow-lg"
+              className="group flex h-full flex-col overflow-hidden rounded-md  bg-[#d1d3d4] shadow-sm transition-all duration-300 hover:-translate-y-1 hover:border-black hover:shadow-lg"
             >
               {/* Product Image */}
               <div className="relative aspect-3/3 w-full overflow-hidden bg-[#adadad]">
@@ -79,7 +80,7 @@ export default function RecommendedProduct() {
                   {product.name}
                 </h3>
 
-                <p className="mt-2 flex-1 text-sm leading-7 text-gray-800">
+                <p className="mt-2 flex-1 text-sm leading-7 text-black">
                   {product.description}
                 </p>
 

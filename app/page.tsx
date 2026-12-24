@@ -7,7 +7,7 @@ import ScrollToTopButton from "@/components/ui/ScrollToTopButton";
 export default function Home() {
   return (
     <main>
-      <div className="bg-black pb-16 md:pb-24">
+      <div className="bg-[#e6e7e8] pb-16 md:pb-24">
         <HeroHeader />
         <RecommendedProduct />
       </div>

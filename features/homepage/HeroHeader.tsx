@@ -4,7 +4,7 @@ import mainImage1 from "../../public/image/heroHeader/MainBanner_horse_mob.jpg";
 
 export default function HeroHeader() {
   return (
-    <div className="relative h-148 select-none overflow-hidden md:h-178.5">
+    <div className="relative h-148 select-none overflow-hidden md:h-178.5 2xl:h-[810px]">
       <div className="hidden sm:block">
         <Image
           src={mainImage2}
