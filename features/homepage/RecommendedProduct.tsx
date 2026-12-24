@@ -63,7 +63,7 @@ export default function RecommendedProduct() {
               className="group flex h-full flex-col overflow-hidden rounded-md border border-black bg-white shadow-sm transition-all duration-300 hover:-translate-y-1 hover:border-black hover:shadow-lg"
             >
               {/* Product Image */}
-              <div className="relative aspect-[4/3] w-full overflow-hidden bg-[#adadad]">
+              <div className="relative aspect-3/3 w-full overflow-hidden bg-[#adadad]">
                 <Image
                   src={product.image}
                   alt={product.name}
