@@ -4,8 +4,10 @@ import Image from "next/image";
 import { useState } from "react";
 import heroImage1 from "../../public/image/heroHeader/hero-header.jpg";
 import heroImage2 from "../../public/image/heroHeader/hero-header2.jpg";
+import mainImage2 from "../../public/image/heroHeader/main-hero.jpg";
+import Link from "next/link";
 
-const slides = [heroImage1, heroImage2, heroImage1, heroImage2];
+const slides = [mainImage2, heroImage2, heroImage1, heroImage2];
 
 export default function HeroHeader() {
   const [active, setActive] = useState(0);
@@ -52,7 +54,7 @@ export default function HeroHeader() {
       ))}
 
       <div className="absolute inset-0 bg-black/70" />
-      <div className="pointer-events-none absolute inset-x-0 bottom-0 h-32 bg-gradient-to-b from-transparent to-[#141414]" />
+      <div className="pointer-events-none absolute inset-x-0 bottom-0 h-32 bg-linear-to-b from-transparent to-[#141414]" />
 
       <div className="pointer-events-none absolute inset-0 z-10 -mr-36 flex items-center sm:-mr-60 md:-mr-[450px] xl:-mr-[650px] 2xl:-mr-[750px] 3xl:-mr-[1150px]">
         <div
@@ -60,16 +62,18 @@ export default function HeroHeader() {
           className="pointer-events-auto mx-auto -mt-20 flex w-5/12 flex-col gap-10 md:w-4/12"
         >
           <h1 className="max-w-3xl text-2xl font-bold leading-relaxed text-white md:text-5xl">
-            مورد اعتماد تولیدکنندگان تجهیزات اصلی (OEM) برای بیش از ۶۵ سال.
+            تنوعی از روانکارها برای هر نیاز صنعتی و حرکتی
           </h1>
           <p className="text-sm font-semibold leading-relaxed text-white md:text-base 2xl:text-xl">
             روان‌کننده‌های ایده‌میتسو (Idemitsu) انتخابِ نخستِ کارخانه‌های
             سازنده برای پر کردن اولیه سیستم‌های میلیون‌ها خودروی ژاپنی هستند که
             در سراسر جهان تولید می‌شوند.
           </p>
-          <button className="h-16 w-40 rounded-sm bg-gold font-bold text-black hover:bg-yellow-300">
-            مشاهده محصولات
-          </button>
+          <Link href="/category">
+            <div className="h-12 w-40 flex justify-center items-center rounded-sm bg-gold font-bold text-black hover:bg-yellow-300">
+              مشاهده محصولات
+            </div>
+          </Link>
         </div>
       </div>
 
@@ -83,7 +87,9 @@ export default function HeroHeader() {
               goTo(index);
             }}
             className={`h-2.5 rounded-full transition-all ${
-              index === active ? "w-8 bg-gold" : "w-2.5 bg-white/70 hover:bg-white"
+              index === active
+                ? "w-8 bg-gold"
+                : "w-2.5 bg-white/70 hover:bg-white"
             }`}
           />
         ))}
