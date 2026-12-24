@@ -1,7 +1,7 @@
 @import "tailwindcss";
 
 @theme inline {
-  --font-sans: var(--font-iran-yekan), ui-sans-serif, system-ui, sans-serif;
+  --font-sans: var(--font-anjoman), ui-sans-serif, system-ui, sans-serif;
 }
 
 * {
@@ -10,5 +10,5 @@
 
 @theme {
   --breakpoint-3xl: 120rem;
-  --color-gold: #FFD700;
+  --color-gold: #d3a200;
 }

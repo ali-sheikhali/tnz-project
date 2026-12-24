@@ -4,30 +4,30 @@ import "./globals.css";
 import NavBar from "@/components/layout/NavBar";
 import Footer from "@/components/layout/Footer";
 
-const iranYekan = localFont({
+const anjoman = localFont({
   src: [
     {
-      path: "../public/fonts/woff2/IRANYekanXFaNum-Light.woff2",
+      path: "../public/fonts/anjoman/AnjomanMax-Thin.woff2",
       weight: "300",
       style: "normal",
     },
     {
-      path: "../public/fonts/woff2/IRANYekanXFaNum-Regular.woff2",
+      path: "../public/fonts/anjoman/AnjomanMax-Medium.woff2",
       weight: "400",
       style: "normal",
     },
     {
-      path: "../public/fonts/woff2/IRANYekanXFaNum-Medium.woff2",
-      weight: "500",
+      path: "../public/fonts/anjoman/AnjomanMax-SemiBold.woff2",
+      weight: "600",
       style: "normal",
     },
     {
-      path: "../public/fonts/woff2/IRANYekanXFaNum-Bold.woff2",
-      weight: "700",
+      path: "../public/fonts/anjoman/AnjomanMax-ExBold.woff2",
+      weight: "800",
       style: "normal",
     },
   ],
-  variable: "--font-iran-yekan",
+  variable: "--font-anjoman",
   display: "swap",
 });
 
@@ -43,7 +43,7 @@ export const viewport: Viewport = {
 
 export default function RootLayout({ children }: LayoutProps<"/">) {
   return (
-    <html lang="fa" dir="rtl" className={`${iranYekan.variable} h-full antialiased`}>
+    <html lang="fa" dir="rtl" className={`${anjoman.variable} h-full antialiased`}>
       <body className="min-h-full flex flex-col bg-black font-sans text-white">
         <NavBar />
         <div className="flex-1">{children}</div>
