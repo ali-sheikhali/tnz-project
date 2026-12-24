@@ -2,6 +2,8 @@
 
 import Link from "next/link";
 import { useState } from "react";
+import logoImage from "@/public/image/Logoweb-13 .png";
+import CompanyLogo from "@/components/layout/CompanyLogo";
 
 const navItems = [
   { href: "/", label: "صفحه اصلی" },
@@ -34,7 +36,9 @@ export default function MobileMenu() {
                 `}
       >
         <div className="flex justify-between items-center p-5">
-          <h2 className="text-xl font-bold text-white">Logo</h2>
+          <Link href="/">
+            <CompanyLogo />
+          </Link>
 
           <button
             onClick={() => setOpen(false)}
