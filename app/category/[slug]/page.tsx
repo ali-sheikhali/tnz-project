@@ -5,6 +5,7 @@ import {
 } from "@/features/categories/services/categoryServices";
 import { Suspense } from "react";
 import CategoryContent from "@/features/categories/components/CategoryContent";
+import Loading from "@/app/loading";
 
 type Props = {
   params: Promise<{ slug: string }>;
@@ -30,7 +31,7 @@ export default async function CategoryProductsPage({ params }: Props) {
 
   return (
     <section>
-       <Suspense fallback={<p>در حال بارگذاری...</p>}>
+       <Suspense fallback={<p><Loading /></p>}>
       <CategoryContent params={params} />
     </Suspense>
     </section>
