@@ -24,7 +24,7 @@ export default async function CategoryContent({ params }: Props) {
     <section className="bg-black pb-10 lg:pb-20">
       <div className="mx-auto w-11/12">
         {/* category title */}
-        <h2 className="mt-12 text-xl font-bold text-white md:text-2xl">
+        <h2 className="mt-12 text-xl font-bold text-gold md:text-2xl">
           محصولات {category?.title}
         </h2>
         {/*  show products with category */}
@@ -51,12 +51,12 @@ export default async function CategoryContent({ params }: Props) {
                   <h3 className="text-lg font-bold text-white">
                     {product.title}
                   </h3>
-                  <p className="mt-2 text-sm leading-7 text-gray-300">
+                  <p className="mt-2 text-xs leading-7 text-gray-400">
                     {product.description}
                   </p>
                   <Link
                     href={`/products/${product.id}`}
-                    className="mt-auto inline-flex w-fit items-center pt-5 text-sm font-semibold text-white transition-colors duration-300 hover:text-gold"
+                    className="mt-auto inline-flex w-fit items-center pt-5 text-sm font-semibold text-gold transition-colors duration-300 hover:text-gold/70"
                   >
                     مشاهده محصول
                     <span className="mr-2 transition-transform duration-300 group-hover:-translate-x-1">
