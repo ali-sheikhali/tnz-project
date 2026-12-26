@@ -12,3 +12,10 @@ import type { ProductType } from "../types/productTypes";
 export function getProductsByCategoryId(categoryId: number): ProductType[] {
   return products.filter((product) => product.categoryId === categoryId);
 }
+
+
+export function getProductDetailById(
+  productId: number
+): ProductType | undefined {
+  return products.find((product) => product.id === productId);
+}
