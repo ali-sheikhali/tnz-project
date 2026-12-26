@@ -37,14 +37,14 @@ export default async function CategoryContent({ params }: Props) {
             {categoryProducts.map((product) => (
               <article
                 key={product.id}
-                className="group flex flex-col overflow-hidden rounded-sm border border-gray-800 bg-neutral-950"
+                className="group flex h-full flex-col overflow-hidden rounded-sm border border-gray-800 bg-neutral-950 shadow-sm transition-all duration-300 hover:-translate-y-1 hover:border-gold hover:shadow-lg"
               >
-                <div className="relative h-56 w-full bg-[#141414]">
+                <div className="relative h-56 w-full overflow-hidden bg-[#141414]">
                   <Image
                     src={product.image}
                     alt={product.title}
                     fill
-                    className="object-contain p-4"
+                    className="object-contain p-4 transition-transform duration-500 group-hover:scale-105"
                   />
                 </div>
                 <div className="flex flex-1 flex-col p-5">
