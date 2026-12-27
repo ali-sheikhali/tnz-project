@@ -69,14 +69,8 @@ export default function ProductDetailContent({ productDetail }: Props) {
 
             <div className="mt-8 flex flex-wrap gap-4">
               <Link
-                href={category ? `/category/${category.slug}` : "/category"}
-                className="inline-flex h-12 items-center justify-center rounded-sm bg-gold px-7 text-sm font-bold text-black transition-colors hover:bg-yellow-300"
-              >
-                بازگشت به محصولات
-              </Link>
-              <Link
                 href="/contact"
-                className="inline-flex h-12 items-center justify-center rounded-sm border border-gold px-7 text-sm font-bold text-gold transition-colors hover:bg-gold/10"
+                className="inline-flex h-12 items-center justify-center rounded-sm border bg-gold px-10 text-sm font-bold text-black transition-colors hover:bg-gold/70"
               >
                 تماس با ما
               </Link>
