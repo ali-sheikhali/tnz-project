@@ -1,7 +1,7 @@
 ﻿"use client";
 
 import Link from "next/link";
-import { useState } from "react";
+import { useEffect, useState } from "react";
 import CompanyLogo from "@/components/layout/CompanyLogo";
 
 const navItems = [
@@ -13,6 +13,18 @@ const navItems = [
 
 export default function MobileMenu() {
   const [open, setOpen] = useState(false);
+
+  // Lock page scrolling while the mobile menu is open
+  useEffect(() => {
+    if (!open) return;
+
+    const previousOverflow = document.body.style.overflow;
+    document.body.style.overflow = "hidden";
+
+    return () => {
+      document.body.style.overflow = previousOverflow;
+    };
+  }, [open]);
 
   return (
     <>
@@ -29,7 +41,7 @@ export default function MobileMenu() {
       {/* Sidebar */}
       <div
         className={`
-                    fixed inset-0 z-50 bg-black/50 backdrop-blur-xl
+                    fixed inset-0 z-50 bg-black/50 backdrop-blur-md
                     transition-transform duration-300 ease-in-out
                     ${open ? "translate-x-0" : "translate-x-full"}
                 `}
