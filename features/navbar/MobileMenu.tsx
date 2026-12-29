@@ -29,7 +29,7 @@ export default function MobileMenu() {
       {/* Sidebar */}
       <div
         className={`
-                    fixed inset-0 z-50 bg-black
+                    fixed inset-0 z-50 bg-black/50 backdrop-blur-xl
                     transition-transform duration-300 ease-in-out
                     ${open ? "translate-x-0" : "translate-x-full"}
                 `}
